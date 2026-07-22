@@ -1,6 +1,7 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, Briefcase, FileText, Kanban, User, Sparkles } from 'lucide-react';
+import { LayoutDashboard, Briefcase, FileText, Kanban, User } from 'lucide-react';
+import { APP_MARK } from '../assets';
 
 export const Sidebar = () => {
   const navItems = [
@@ -23,18 +24,17 @@ export const Sidebar = () => {
     }}>
       {/* Brand Logo */}
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', padding: '0 0.5rem' }}>
-        <div style={{
-          width: '38px',
-          height: '38px',
-          borderRadius: '10px',
-          background: 'var(--primary-gradient)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          boxShadow: 'var(--shadow-glow)'
-        }}>
-          <Sparkles size={22} color="#fff" />
-        </div>
+        <img
+          src={APP_MARK}
+          alt="InternAI"
+          style={{
+            width: '42px',
+            height: '42px',
+            borderRadius: '10px',
+            objectFit: 'cover',
+            boxShadow: 'var(--shadow-glow)'
+          }}
+        />
         <div>
           <h2 className="brand-font" style={{ fontSize: '1.25rem', lineHeight: '1.1' }}>
             Intern<span className="gradient-text">AI</span>

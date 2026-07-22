@@ -5,6 +5,7 @@ import JobCard from '../components/JobCard';
 import MatchCard from '../components/MatchCard';
 import { useAuth } from '../hooks/useAuth';
 import api from '../services/api';
+import { APP_MARK } from '../assets';
 
 export const Dashboard = () => {
   const { user } = useAuth();
@@ -113,7 +114,20 @@ export const Dashboard = () => {
       {/* Welcome Banner */}
       <div className="glass-card" style={{ marginBottom: '2rem', background: 'linear-gradient(135deg, rgba(99,102,241,0.12) 0%, rgba(217,70,239,0.08) 100%)', border: '1px solid rgba(99,102,241,0.3)' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+            <img
+              src={APP_MARK}
+              alt="InternAI"
+              style={{
+                width: '64px',
+                height: '64px',
+                borderRadius: '14px',
+                objectFit: 'cover',
+                flexShrink: 0,
+                boxShadow: 'var(--shadow-glow)'
+              }}
+            />
+            <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.875rem', color: '#a855f7', marginBottom: '0.25rem' }}>
               <Zap size={16} /> AI Career Co-Pilot Active
             </div>
@@ -123,6 +137,7 @@ export const Dashboard = () => {
             <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem' }}>
               Gemini AI identified top internship matches based on your latest profile skills.
             </p>
+            </div>
           </div>
           <button className="btn-primary" onClick={() => navigate('/resume')}>
             <Sparkles size={16} /> Auto-Optimize Profile

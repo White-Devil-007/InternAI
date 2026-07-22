@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Sparkles, ArrowRight, Lock, Mail, User as UserIcon, AlertCircle, Loader2 } from 'lucide-react';
+import { ArrowRight, Lock, Mail, User as UserIcon, AlertCircle, Loader2 } from 'lucide-react';
 import { useAuth } from '../hooks/useAuth';
+import { APP_LOGO } from '../assets';
 
 export const Login = () => {
   const { login, register } = useAuth();
@@ -41,22 +42,18 @@ export const Login = () => {
       <div className="glass-card" style={{ maxWidth: '440px', width: '100%', padding: '2.5rem 2rem' }}>
         {/* Brand Header */}
         <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
-          <div style={{
-            width: '52px',
-            height: '52px',
-            borderRadius: '14px',
-            background: 'var(--primary-gradient)',
-            display: 'inline-flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            marginBottom: '0.85rem',
-            boxShadow: 'var(--shadow-glow)'
-          }}>
-            <Sparkles size={28} color="#fff" />
-          </div>
-          <h1 className="brand-font" style={{ fontSize: '1.65rem', marginBottom: '0.25rem' }}>
-            Intern<span className="gradient-text">AI</span> Platform
-          </h1>
+          <img
+            src={APP_LOGO}
+            alt="InternAI"
+            style={{
+              width: '220px',
+              maxWidth: '100%',
+              display: 'block',
+              margin: '0 auto 1rem',
+              borderRadius: '12px',
+              boxShadow: '0 14px 35px rgba(15, 23, 42, 0.35)'
+            }}
+          />
           <p style={{ color: 'var(--text-muted)', fontSize: '0.875rem' }}>
             {isRegister ? 'Create your account to start AI internship matching' : 'Sign in to access your candidate dashboard'}
           </p>

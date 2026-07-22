@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">InternAI logo</title>
+  <desc id="desc">InternAI wordmark with an upward blue arrow and anchor-inspired AI mark.</desc>
+  <defs>
+    <linearGradient id="markGradient" x1="140" y1="150" x2="408" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="0.45" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="176" y1="242" x2="466" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="0.68" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="#f8fbff"/>
+  <g transform="translate(0 -8)">
+    <path d="M248 190 315 112 353 151 430 73 442 130 411 111 355 187 316 151 275 204Z" fill="url(#markGradient)"/>
+    <path d="M300 90h28v84h-28z" fill="#1d4ed8"/>
+    <path d="M276 126h76v30h-76z" fill="#1e40af"/>
+    <circle cx="314" cy="76" r="23" fill="none" stroke="#38bdf8" stroke-width="13"/>
+    <path d="M287 202h54v20h-54z" fill="#1d4ed8"/>
+    <path d="M314 174c0 19-12 28-27 28h54c-15 0-27-9-27-28Z" fill="#2563eb"/>
+  </g>
+  <text x="320" y="258" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#textGradient)">InternAI</text>
+  <text x="320" y="292" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="1.2" fill="#334155">ARTIFICIAL INTELLIGENCE INTERNSHIPS</text>
+</svg>
